@@ -1,0 +1,33 @@
+{
+  "profile_id": "marcus-williams",
+  "name": "Marcus Williams",
+  "img": "assets/img/marcus-williams.jpg",
+  "grade": "College Sophomore",
+  "school_type": "Community College",
+  "specialties": "Business, Communication, Creative Writing",
+  "academic_performance": {
+    "grades": "B's and C's, improving trend",
+    "assessment_scores": "At grade level, strong in verbal skills",
+    "attendance": "92% (good attendance)"
+  },
+  "goals": [
+    "Transfer to a four-year university",
+    "Develop entrepreneurial skills",
+    "Improve study habits and academic performance"
+  ],
+  "challenges": [
+    "First-generation college student with limited guidance",
+    "Financial constraints affecting study time",
+    "Balancing work and school responsibilities"
+  ],
+  "interests": "Music production, social media marketing, basketball, entrepreneurship, community organizing, creative writing",
+  "background_knowledge": "intermediate",
+  "learning_style": [
+    "example_first",
+    "hands_on",
+    "verbal"
+  ],
+  "language_pref": "en-US",
+  "created_at": "2025-09-21 18:49:50.048855",
+  "updated_at": "2025-09-21 18:49:50.048856"
+}

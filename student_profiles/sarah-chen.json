@@ -1,0 +1,32 @@
+{
+  "profile_id": "sarah-chen",
+  "name": "Sarah Chen",
+  "img": "assets/img/sarah-chen.jpg",
+  "grade": "11th Grade",
+  "school_type": "Urban High School",
+  "specialties": "STEM subjects, Mathematics, Science",
+  "academic_performance": {
+    "grades": "A's and B's consistently",
+    "assessment_scores": "Above grade level in Math and Science",
+    "attendance": "98% (excellent attendance)"
+  },
+  "goals": [
+    "Prepare for AP exams and college applications",
+    "Develop leadership skills in STEM",
+    "Explore engineering career paths"
+  ],
+  "challenges": [
+    "Perfectionism leading to stress and anxiety",
+    "Difficulty with time management and work-life balance",
+    "Imposter syndrome in advanced classes"
+  ],
+  "interests": "Robotics, coding, environmental science, debate team, volunteer work, technology innovation",
+  "background_knowledge": "advanced",
+  "learning_style": [
+    "visual",
+    "verbal"
+  ],
+  "language_pref": "en-US",
+  "created_at": "2025-09-21 18:49:50.048852",
+  "updated_at": "2025-09-21 18:49:50.048853"
+}

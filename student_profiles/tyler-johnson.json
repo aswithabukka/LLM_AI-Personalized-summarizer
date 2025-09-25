@@ -1,0 +1,33 @@
+{
+  "profile_id": "tyler-johnson",
+  "name": "Tyler Johnson",
+  "img": "assets/img/tyler-johnson.jpg",
+  "grade": "8th Grade",
+  "school_type": "Rural Middle School",
+  "specialties": "Hands-on Learning, Social Studies",
+  "academic_performance": {
+    "grades": "C's and D's, occasional F's",
+    "assessment_scores": "Below grade level in Math and ELA",
+    "attendance": "85% (frequent absences)"
+  },
+  "goals": [
+    "Catch up academically before entering high school",
+    "Improve attendance and engagement",
+    "Find a career path that fits his interests"
+  ],
+  "challenges": [
+    "Low motivation and engagement in school",
+    "Home life instability impacting school performance",
+    "Struggles with traditional lecture-style learning"
+  ],
+  "interests": "Automotive repair, history, video games, creative projects, hands-on learning, vocational skills",
+  "background_knowledge": "novice",
+  "learning_style": [
+    "hands_on",
+    "visual",
+    "example_first"
+  ],
+  "language_pref": "en-US",
+  "created_at": "2025-09-21 18:49:50.048837",
+  "updated_at": "2025-09-21 18:49:50.048842"
+}

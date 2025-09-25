@@ -1,0 +1,32 @@
+{
+  "profile_id": "emma-rodriguez",
+  "name": "Emma Rodriguez",
+  "img": "assets/img/emma-rodriguez.jpg",
+  "grade": "5th Grade",
+  "school_type": "Elementary School",
+  "specialties": "Reading, Art, Creative Expression",
+  "academic_performance": {
+    "grades": "A's and B's in most subjects",
+    "assessment_scores": "Above grade level in Reading, at level in Math",
+    "attendance": "96% (very good attendance)"
+  },
+  "goals": [
+    "Improve math skills and confidence",
+    "Develop artistic talents",
+    "Build friendships and social skills"
+  ],
+  "challenges": [
+    "Math anxiety and lack of confidence in numbers",
+    "Shyness in group settings and presentations",
+    "Difficulty focusing during long lessons"
+  ],
+  "interests": "Drawing, storytelling, animals, nature, dance, crafts, reading fantasy books",
+  "background_knowledge": "intermediate",
+  "learning_style": [
+    "visual",
+    "example_first"
+  ],
+  "language_pref": "en-US",
+  "created_at": "2025-09-21 18:49:50.048858",
+  "updated_at": "2025-09-21 18:49:50.048859"
+}
